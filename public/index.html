@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>API</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            text-align: center;
+            background-color: #fcfff6;
+            font-family: Arial, Helvetica, sans-serif !important;
+            font-size: 25px;
+
+        }
+
+        h1 {
+            font-size: 50px !important;
+            font-weight: bold;
+        }
+
+        h2 {
+            font-size: 40px !important;
+            font-weight: bold;
+        }
+
+        .card-title {
+            font-size: 35px !important;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #556b2f;
+            color: white;
+            font-size: 25px;
+            border-radius: 10px;
+            margin: 50px;
+            padding: 10px 100px 10px 100px;
+            border-color: #556b2f00;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Random User Generator</h1>
+
+    <button id="generateBtn">Generate</button>
+
+    <hr>
+
+    <div class="card" style="width: 30rem; margin:auto; background-color: #bbc79d;" id="userData">
+        <img id="profilePicture" src="" alt="User photo" class="card-img-top">
+        <div class="card-body">
+            <h5 class="card-title my-4" id="fullName">Full Name</h5>
+            <p class="card-text">Gender: <span id="gender"></span></p>
+            <p class="card-text">Age: <span id="age"></span></p>
+            <p class="card-text">Date of birth: <span id="dateOfBirth"></span></p>
+            <p class="card-text">City: <span id="city"></span></p>
+            <p class="card-text">Full address: <span id="fullAddress"></span></p>
+            <p class="card-text">Country: <span id="countryName"></span></p>
+            <p class="card-text">Capital city: <span id="countryCapital"></span></p>
+            <p class="card-text">Official languages: <span id="languages"></span></p>
+            <p class="card-text">Currencies: <span id="currencies"></span></p>
+            <p class="card-text">National flag: <br><img id="nationalFlag" src="" alt="Country flag"
+                    style="width:100px; margin-top:10px;"></p>
+            <p class="card-text"><span id="exchangeUSD"></span></p>
+            <p class="card-text"><span id="exchangeKZT"></span></p>
+        </div>
+    </div>
+
+    <hr>
+
+    <h2 class="my-5">Top news from <span id="newsCountry"></span></h2>
+
+    <div class="container mt-4">
+        <div class="row justify-content-center g-4" id="newsContainer"></div>
+    </div>
+    <script src="button.js"></script>
+</body>
+
+</html>
